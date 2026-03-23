@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="UTF-8">
+	<title>PIZZA by the SLICE</title>
+
+</head>
+<body>
+	<form>
+		<div class="container">
+			<div>
+				<h1>PIZZA by the SLICE</h1>
+			</div>
+			
+			<div>
+				<label for="full_name">full name: </label>
+				<input type="text" placeholder="full name" required>
+			</div>
+
+			<div>
+				<label for="email">email: </label>
+				<input type="email" placeholder="email" required>
+			</div>
+			
+			<div>
+				<label for="phone">phone number: </label>
+				<input type="tel" placeholder="phone number" required min=7 max=11>
+			</div>
+			
+			<div>
+				<label for="age">age: </label>
+				<input type="num" placeholder="age" required min=13 max=99>
+			</div>
+			
+		<!--PIZZA SIZE-->
+			<div>
+				<label for="pizzaSize">pizza size: </label>
+			</div>
+			<div>
+				<label for="small">Small</label>
+				<input type="radio" name="size">		
+			</div>
+			<div>
+				<label for="medium">Medium</label>
+				<input type="radio" name="size">		
+			</div>
+			<div>
+				<label for="large">Large</label>
+				<input type="radio" name="size">		
+			</div>
+			<div>
+				<label for="extraLarge">Extra Lagre</label>
+				<input type="radio" name="size">		
+			</div>
+
+		<!--CRUST TYPE-->
+			<div>
+				<label for="delivery">crust type: </label>
+			</div>
+			<div>
+				<select>
+					<option selected disabled>-- Choose a crust --</option>
+					<option value="thin">Thin</option>
+					<option value="thick">Thick</option>
+					<option value="stuffed">Stuffed</option>
+					<option value="glutenFree">Gluten-free</option>
+				</select>
+			</div>
+
+		<!--SAUCE-->
+			<div>
+				<label for="sauce">sauce: </label>
+			</div>
+			<div>
+				<select>
+					<option selected disabled>-- Choose a sauce --</option>
+					<optgroup label="Classic">
+						<option value="tomato">Tomato</option>
+						<option value="pesto">Pesto</option>
+					</optgroup>
+					<optgroup label="Special">
+						<option value="barbeque">Barbeque</option>
+						<option value="garlic white">Garlic White</option>
+					</optgroup>
+				</select>
+			</div>
+
+		<!--TOPPINGS-->
+			<div>
+				<label for="toppings">toppings: </label>
+			</div>
+			<div>
+				<label for="cheese">Cheese</label>
+				<input type="checkbox" disabled>
+				
+				<label for="pepperoni">Pepperoni</label>
+				<input type="checkbox">
+				
+				<label for="mushrooms">Mushrooms</label>
+				<input type="checkbox">
+				
+				<label for="onions">Onions</label>
+				<input type="checkbox">
+				
+				<label for="bellPepper">Bell Pepper</label>
+				<input type="checkbox">
+				
+				<label for="olives">Olives</label>
+				<input type="checkbox">
+				
+				<label for="bacon">Bacon</label>
+				<input type="checkbox">
+				
+				<label for="pineappleese">Pineapple</label>
+				<input type="checkbox" title="Warning: Pineapple on pizza is controversial!">
+			</div>
+
+		<!--DELIVERY METHOD-->
+			<div>
+				<label for="delivery">delivery method: </label>
+			</div>
+			<div>
+				<div>
+					<label for="home">Home</label>
+					<input type="radio" name="opt">		
+				</div>
+				<div>
+					<label for="delivery">Delivery</label>
+					<input type="radio" name="opt">		
+				</div>
+				<div>
+					<label for="pickup">Pickup</label>
+					<input type="radio" name="opt">		
+				</div>
+			</div>
+			<div>
+				<label for="delivery">textarea</label>
+				<textarea rows = "3">Text content...</textarea>
+			</div>
+			
+		<!--PAYMENT INFORMATION-->
+			<div>
+				<label for="payment">payment option: </label>
+			</div>
+			<div>
+				<select>
+					<option disabled>-- Choose  payment option --</option>
+					<option value="credit card">Credit Card</option>
+					<option value="gcash">GCash</option>
+					<option value="cashOnDelivery">Cash on Delivery</option>
+				</select>
+			</div>
+			
+		<!--FORM BUTTONS-->-
+			<div>
+				<label for="sauce">Place My Order</label>
+				<input type="submit">
+			</div>
+			<div>
+				<label for="sauce">Start Over</label>
+				<input type="reset">
+			</div>
+			
+			
+			
+		</div>
+	</form>
+</body>
+</html>
